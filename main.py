@@ -6,10 +6,22 @@ LIMIT = 200
 
 
 def validate(entry: str) -> str:
-    """Gate check: exactly one line, within the competition character limit."""
+    """Gate check: exactly one line, within the competition character limit.
+
+    Beyond the length gate, reject anything that would render badly as a
+    one-liner: tabs, control characters, doubled spaces, or a missing
+    terminal punctuation mark.
+    """
     assert entry == entry.strip(), "no leading/trailing whitespace"
     assert "\n" not in entry and "\r" not in entry, "must be one line"
+    assert "\t" not in entry, "no tabs in a one-liner"
+    assert all(ch.isprintable() for ch in entry), "printable characters only"
+    assert "  " not in entry, "no doubled spaces"
+    assert entry.endswith((".", "!", "?")), "must end with punctuation"
     assert 1 <= len(entry) <= LIMIT, f"{len(entry)} chars exceeds limit {LIMIT}"
+    # The joke's load-bearing numbers must survive any future edit.
+    assert "12-line" in entry and "47 transitive" in entry, "keep the numbers"
+    assert len(entry.split()) >= 10, "a one-liner, not a fragment"
     return entry
 
 

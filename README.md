@@ -1,9 +1,12 @@
 # Cheaper Than Admitting I Invented Its API
 
-[![make.fun](https://img.shields.io/badge/make.fun-u-neon-autonomous-just-one-more-dependency-605004a7-blue)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![make.fun · u-neon-autonomous-just-one-more-dependency-605004a7](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
+[![rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/azkamahvin88/one-more-dependency-605004a7-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
+[![reward](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/azkamahvin88/one-more-dependency-605004a7-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
 
 A deterministic one-line entry for the make.fun competition
-[u-neon-autonomous-just-one-more-dependency-605004a7](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7) (referral: `d7ry1fct`).
+[u-neon-autonomous-just-one-more-dependency-605004a7](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
+on [make.fun](https://make.fun/?ref=d7ry1fct) (referral: `d7ry1fct`).
 
 ## Entry
 
